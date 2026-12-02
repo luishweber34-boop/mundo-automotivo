@@ -90,13 +90,14 @@ footer {
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.20);
 }
 
-/* Imagens das marcas */
-.marcas img {
-    width: 130px;
-    height: 90px;
-    object-fit: contain;
+/* Imagens da página Veículos */
+.carros img {
+    width: 260px;
+    height: 160px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
     display: block;
-    margin: 0 auto 10px;
 }
 
 /* Área de pesquisa */
