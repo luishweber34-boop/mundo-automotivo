@@ -14,7 +14,7 @@ body {
 
 /* Cabeçalho e banner */
 header {
-    background-image:url(imagens/banner.jpg);
+    background-image: url(imagens/banner.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -25,7 +25,7 @@ header {
 }
 
 /* Configura o banner */
-.banner img{
+.banner img {
     width: 100%;
     height: 300px;
     object-fit: cover;
@@ -127,14 +127,14 @@ footer {
 .carros {
     display: flex;
     justify-content: center;
-    gap: 30px;
+    gap: 20px;
     flex-wrap: wrap;
 }
 
 /* Imagens dos veículos */
 .carros img {
-    width: 400px;
-    height: 250px;
+    width: 260px;
+    height: 160px;
     object-fit: cover;
     border-radius: 8px;
 }
@@ -253,7 +253,7 @@ form button:hover {
 
     .carros img {
         width: 100%;
-        max-width: 400px;
+        max-width: 260px;
     }
 
     .marcas {
