@@ -90,14 +90,13 @@ footer {
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.20);
 }
 
-/* Imagens da página Veículos */
-.carros img {
-    width: 260px;
-    height: 160px;
-    max-width: 100%;
-    object-fit: cover;
-    border-radius: 8px;
+/* Imagens das marcas */
+.marcas img {
+    width: 130px;
+    height: 90px;
+    object-fit: contain;
     display: block;
+    margin: 0 auto 10px;
 }
 
 /* Área de pesquisa */
@@ -128,32 +127,19 @@ footer {
 .carros {
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 20px;
     flex-wrap: wrap;
 }
 
 /* Imagens dos veículos */
 .carros img {
-    width: 260px;
-    height: 160px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-/* Ajuste exclusivo da página Veículos */
-main .carros {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-}
-
-main .carros img {
     width: 220px;
     height: 140px;
     max-width: 100%;
     object-fit: cover;
     border-radius: 8px;
+    display: block;
 }
 
 /* Remove sublinhado dos links */
@@ -263,18 +249,34 @@ form button:hover {
 /* Ajustes para celulares */
 @media (max-width: 600px) {
 
+    nav {
+        margin-top: 40px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px 5px;
+    }
+
     .carros {
         flex-direction: column;
         align-items: center;
     }
 
     .carros img {
-        width: 100%;
-        max-width: 260px;
+        width: 90%;
+        max-width: 220px;
+        height: 140px;
     }
 
     .marcas {
         grid-template-columns: 1fr;
+    }
+
+    .marcas img {
+        width: 100px;
+        height: 70px;
+        object-fit: contain;
     }
 
     .lista-carros {
@@ -285,6 +287,10 @@ form button:hover {
     .card-carro {
         width: 100%;
         max-width: 400px;
+    }
+
+    .card-carro img {
+        height: 180px;
     }
 
     main {
