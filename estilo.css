@@ -139,6 +139,22 @@ footer {
     object-fit: cover;
     border-radius: 8px;
 }
+/* Ajuste exclusivo da página Veículos */
+main .carros {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+main .carros img {
+    width: 220px;
+    height: 140px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
 
 /* Remove sublinhado dos links */
 a {
