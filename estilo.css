@@ -14,7 +14,7 @@ body {
 
 /* Cabeçalho e banner */
 header {
-    background-image: url(imagens/banner.jpg);
+    background-image: url("imagens/banner.jpg.jpeg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
