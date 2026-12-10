@@ -30,15 +30,21 @@ header {
     position: absolute;
     top: 50px;
     right: 30px;
-    color: #00FF00;
+    color: #00FF00 !important;
     font-size: 20px;
     font-weight: 900;
     text-shadow: 1px 1px 3px black;
 }
 
-.telefone strong {
-    color: white;
+/* Mantém somente os números em branco */
+.telefone strong,
+.telefone a,
+.telefone a:visited,
+.telefone a:active {
+    color: white !important;
+    -webkit-text-fill-color: white !important;
     font-weight: 900;
+    text-decoration: none;
 }
 
 /* Configura o banner */
@@ -277,9 +283,19 @@ form button:hover {
 
     .telefone {
         position: static;
+        display: block;
         text-align: center;
         margin-top: 10px;
         margin-bottom: 15px;
+        color: #00FF00 !important;
+    }
+
+    .telefone strong,
+    .telefone a,
+    .telefone a:visited,
+    .telefone a:active {
+        color: white !important;
+        -webkit-text-fill-color: white !important;
     }
 
     .carros {
