@@ -27,12 +27,15 @@ header {
 
 .telefone {
     position: absolute;
-    top: 65px;
+    top: 110px;
     right: 30px;
     color: #00FF00;
     font-size: 20px;
     font-weight: 900;
     text-shadow: 1px 1px 3px black;
+}
+.telefone strong {
+    color: white;
 }
 
 /* Configura o banner */
